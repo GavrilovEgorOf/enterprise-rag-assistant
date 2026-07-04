@@ -1,0 +1,30 @@
+{
+  "name": "enterprise_rag_eval_v1",
+  "questions": [
+    {"question": "How many vacation days can employees request per year?", "relevant_chunk_ids": [], "ground_truth_answer": "20 days paid vacation"},
+    {"question": "How far in advance must vacation be requested?", "relevant_chunk_ids": [], "ground_truth_answer": "14 days"},
+    {"question": "How many remote work days are allowed per week?", "relevant_chunk_ids": [], "ground_truth_answer": "3 days"},
+    {"question": "When do performance reviews occur?", "relevant_chunk_ids": [], "ground_truth_answer": "June and December"},
+    {"question": "How often must API keys be rotated?", "relevant_chunk_ids": [], "ground_truth_answer": "90 days"},
+    {"question": "What happens to questions with prompt injection patterns?", "relevant_chunk_ids": [], "ground_truth_answer": "blocked at API layer"},
+    {"question": "How long are audit logs retained?", "relevant_chunk_ids": [], "ground_truth_answer": "730 days"},
+    {"question": "What embedding model is used for local development?", "relevant_chunk_ids": [], "ground_truth_answer": "sentence-transformers/all-MiniLM-L6-v2"},
+    {"question": "What is the refund window for the product?", "relevant_chunk_ids": [], "ground_truth_answer": "14 days with fewer than 100 API calls"},
+    {"question": "What retrieval mode does the pipeline use?", "relevant_chunk_ids": [], "ground_truth_answer": "hybrid BM25 and dense embeddings"},
+    {"question": "What are the four stages of a RAG pipeline?", "relevant_chunk_ids": [], "ground_truth_answer": "ingestion chunking retrieval generation"},
+    {"question": "What is precision@k used for?", "relevant_chunk_ids": [], "ground_truth_answer": "measuring relevant chunks in top-k"},
+    {"question": "What MFA is required for remote work?", "relevant_chunk_ids": [], "ground_truth_answer": "MFA required with VPN"},
+    {"question": "What is the Free tier query limit?", "relevant_chunk_ids": [], "ground_truth_answer": "100 queries per month"},
+    {"question": "What is the Pro tier query limit?", "relevant_chunk_ids": [], "ground_truth_answer": "10000 queries per month"},
+    {"question": "What is the Enterprise support SLA for P1?", "relevant_chunk_ids": [], "ground_truth_answer": "4 hours"},
+    {"question": "Where should secrets be stored?", "relevant_chunk_ids": [], "ground_truth_answer": "company vault not git"},
+    {"question": "How long are uploaded documents retained?", "relevant_chunk_ids": [], "ground_truth_answer": "365 days"},
+    {"question": "What does audit log record for ask requests?", "relevant_chunk_ids": [], "ground_truth_answer": "question chunk ids document ids"},
+    {"question": "What access scope applies to documents?", "relevant_chunk_ids": [], "ground_truth_answer": "project_id"},
+    {"question": "What integration options are available?", "relevant_chunk_ids": [], "ground_truth_answer": "REST API Python SDK webhooks"},
+    {"question": "What is faithfulness in RAG eval?", "relevant_chunk_ids": [], "ground_truth_answer": "answer grounded in retrieved context"},
+    {"question": "What citation format is used in answers?", "relevant_chunk_ids": [], "ground_truth_answer": "inline bracket numbers"},
+    {"question": "What is the Pro support response time?", "relevant_chunk_ids": [], "ground_truth_answer": "24 hours"},
+    {"question": "What VPN requirement exists for remote work?", "relevant_chunk_ids": [], "ground_truth_answer": "VPN access required"}
+  ]
+}

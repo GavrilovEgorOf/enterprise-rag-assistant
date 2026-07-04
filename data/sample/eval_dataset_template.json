@@ -1,0 +1,25 @@
+{
+  "name": "sample_corpus_v1",
+  "questions": [
+    {
+      "question": "What are the four stages of a RAG pipeline?",
+      "relevant_chunk_ids": [],
+      "ground_truth_answer": "document ingestion, chunking, vector retrieval, and grounded answer generation"
+    },
+    {
+      "question": "What is precision@k used for in RAG evaluation?",
+      "relevant_chunk_ids": [],
+      "ground_truth_answer": "measuring how many top-k retrieved chunks are relevant"
+    },
+    {
+      "question": "What is the refund window for customers?",
+      "relevant_chunk_ids": [],
+      "ground_truth_answer": "14 days with fewer than 100 API calls"
+    },
+    {
+      "question": "Which embedding model is used for local development?",
+      "relevant_chunk_ids": [],
+      "ground_truth_answer": "sentence-transformers/all-MiniLM-L6-v2"
+    }
+  ]
+}
