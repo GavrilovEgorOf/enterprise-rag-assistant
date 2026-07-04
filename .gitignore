@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/chroma/
+data/uploads/
+data/bm25/
+data/audit.db
+.pytest_cache/
+.ruff_cache/
+frontend/node_modules/
+frontend/dist/
